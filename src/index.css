@@ -1,0 +1,154 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background: #4a90e2;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.navbar h1 {
+  font-size: 1.5rem;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #e0e0e0;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Grid layout for candidates */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* Candidate cards */
+.candidate-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+
+.candidate-card:hover {
+  transform: translateY(-6px);
+}
+
+.candidate-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.candidate-card p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Vote button */
+.vote-btn {
+  background: #4a90e2;
+  color: #fff;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.vote-btn:hover {
+  background: #357ab8;
+}
+
+/* Leader banner */
+.leader-banner {
+  margin: 25px 0;
+  padding: 16px;
+  background: #e6ffed;
+  border: 2px solid #57b857;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* Results table */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+.results-table th,
+.results-table td {
+  padding: 14px 18px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.results-table th {
+  background: #f7f7f7;
+  font-weight: bold;
+}
+
+.results-table tr:hover {
+  background: #fafafa;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vote-btn {
+    width: 100%;
+    padding: 14px;
+  }
+}
